@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.DS_Store
+
+# The warehouse is rebuilt from data/raw on every run
+data/*.duckdb
+data/*.duckdb.wal
+
+# dbt build files
+transform/target/
+transform/logs/
+transform/dbt_packages/
+transform/.user.yml
+logs/

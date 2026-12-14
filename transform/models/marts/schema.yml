@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: fct_daily_carbon
+    description: Daily summary of carbon intensity in UK local time.
+    columns:
+      - name: day_uk
+        tests: [unique, not_null]
+      - name: avg_intensity
+        tests:
+          - value_between:
+              arguments:
+                min_value: 0
+                max_value: 1000
+
+  - name: fct_hourly_profile
+    description: Average intensity by hour of day, weekdays vs weekends.
+
+  - name: fct_daily_fuel_mix
+    description: Average daily share of each fuel.
+
+  - name: fct_intensity_vs_wind
+    description: Half-hourly intensity alongside wind share, for correlation analysis.

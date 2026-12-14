@@ -1,0 +1,8 @@
+grid_carbon:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      # Path is relative to the folder dbt is run from (the transform/ folder)
+      path: "{{ env_var('WAREHOUSE_PATH', '../data/warehouse.duckdb') }}"
+      threads: 2

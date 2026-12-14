@@ -1,0 +1,19 @@
+name: grid_carbon
+version: "1.0.0"
+config-version: 2
+profile: grid_carbon
+
+model-paths: ["models"]
+test-paths: ["tests"]
+
+models:
+  grid_carbon:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts
+
+flags:
+  send_anonymous_usage_stats: false
