@@ -8,7 +8,7 @@ Period: 15 Sep 2026 to 18 Dec 2026 (95 days)
 - Measured (actual) readings: **99%**; the rest are the official forecasts, used until the measurement is published.
 - Cleanest day: **Fri 09 Oct** (48 gCO2/kWh). Dirtiest day: **Mon 09 Nov** (261 gCO2/kWh).
 - On weekdays, the cleanest hour to use electricity was **03:00** (124 gCO2/kWh) and the dirtiest was **18:00** (174 gCO2/kWh).
-- Low-carbon sources (wind, solar, nuclear, hydro, biomass) supplied **59.5%** of generation on average.
+- Low-carbon sources (wind, solar, nuclear, hydro, biomass) supplied **59.6%** of generation on average.
 - Correlation between wind share and carbon intensity: **-0.84** (negative means more wind goes with cleaner electricity).
 
 ## Charts
