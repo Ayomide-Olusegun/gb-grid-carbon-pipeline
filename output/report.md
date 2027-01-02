@@ -1,6 +1,6 @@
 # GB grid carbon report
 
-Period: 15 Sep 2026 to 01 Jan 2027 (105 days)
+Period: 15 Sep 2026 to 02 Jan 2027 (106 days)
 
 ## Key findings
 
@@ -8,7 +8,7 @@ Period: 15 Sep 2026 to 01 Jan 2027 (105 days)
 - Measured (actual) readings: **99%**; the rest are the official forecasts, used until the measurement is published.
 - Cleanest day: **Sat 26 Dec** (46 gCO2/kWh). Dirtiest day: **Mon 09 Nov** (261 gCO2/kWh).
 - On weekdays, the cleanest hour to use electricity was **03:00** (116 gCO2/kWh) and the dirtiest was **18:00** (164 gCO2/kWh).
-- Low-carbon sources (wind, solar, nuclear, hydro, biomass) supplied **61.5%** of generation on average.
+- Low-carbon sources (wind, solar, nuclear, hydro, biomass) supplied **61.6%** of generation on average.
 - Correlation between wind share and carbon intensity: **-0.86** (negative means more wind goes with cleaner electricity).
 
 ## Charts
